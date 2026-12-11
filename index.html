@@ -106,7 +106,7 @@ h2{font-size:clamp(2rem,4.5vw,3.3rem)}
 .bonus-list li>div:last-child{max-width:52ch}
 .bonus-list strong{margin-bottom:.25rem}
 .bonus-cover{width:min(360px,100%);aspect-ratio:1;border:0}
-.plan-cover{width:100%;aspect-ratio:16/9;margin-top:1rem;border:0}
+.plan-cover{width:100%;aspect-ratio:1;margin-top:1rem;border:0}
 .seal{justify-self:center;width:clamp(145px,25vw,195px);aspect-ratio:1;display:grid;align-content:center;justify-items:center;gap:.2rem;background:#22624c;color:white;border-radius:50%;border:5px solid #22624c;box-shadow:inset 0 0 0 3px #c9e8ad,0 5px 0 #ccd6ad;transform:rotate(-6deg);line-height:1;text-transform:uppercase;font-weight:850;letter-spacing:.08em;font-size:.76rem}
 .seal strong{font-size:clamp(2rem,5vw,3rem);letter-spacing:-.06em;color:#e8f9c9;text-transform:none}
 /* Christmas reds and greens lead into a midnight-blue New Year's palette. */
@@ -215,15 +215,15 @@ footer .brand{font-family:Poppins,system-ui,sans-serif;font-size:1.25rem;line-he
 <li><div class="media-slot bonus-cover" data-media="extras" data-alt="Capa do bônus"></div><div><strong>Jogos Extras sem Impressora</strong>Brincadeiras faladas para o anfitrião conduzir lendo as regras no celular e depois guardar o aparelho.</div></li>
 </ol></div></section>
 <section class="section plans" id="planos"><div class="wrap">
-<h2>Escolha seu kit</h2><p class="sub">O Básico já inclui as 100 atividades e os roteiros das duas festas. O Completo acrescenta cinco bônus para a troca de presentes, a contagem regressiva e outros momentos da noite. Pagamento único.</p>
+<h2>Escolha seu kit</h2><p class="sub">O Básico inclui 60 jogos — 30 de Natal e 30 de Ano Novo — com os roteiros das duas festas. O Completo acrescenta cinco bônus para a troca de presentes, a contagem regressiva e outros momentos da noite. Pagamento único.</p>
 <div class="cards">
-<article class="plan"><h3>Plano Básico</h3><div class="media-slot plan-cover" data-media="planoBasico" data-alt="Capa do Plano Básico"></div><p class="price">R$ 9,90</p><ul><li>100 jogos e brincadeiras (50 de Natal + 50 da Virada)</li><li>Bingo, mímica, quiz e desafios de mesa</li><li>Cartelas, cartas, fichas e regras em PDF A4</li><li>Roteiro rápido para o anfitrião</li></ul><button class="btn" type="button" id="basic">Comprar agora</button></article>
+<article class="plan"><h3>Plano Básico</h3><div class="media-slot plan-cover" data-media="planoBasico" data-alt="Mockup quadrado do Plano Básico"></div><p class="price">R$ 9,90</p><ul><li>60 jogos e brincadeiras (30 de Natal + 30 de Ano Novo)</li><li>Bingo, mímica, quiz e desafios de mesa</li><li>Cartelas, cartas, fichas e regras em PDF A4</li><li>Roteiro rápido para o anfitrião</li></ul><button class="btn" type="button" id="basic">Comprar agora</button></article>
 <article class="plan complete"><h3>Plano Completo</h3><div class="media-slot plan-cover" data-media="planoCompleto" data-alt="Capa do Plano Completo"></div><p class="price">R$ 22,90</p><ul><li>Tudo do Plano Básico</li><li>Gincana da Família e Cartas de Histórias</li><li>Amigo Secreto com Pistas e Cápsula da Virada</li><li>Jogos Extras sem Impressora</li></ul><button class="btn" type="button" data-checkout="complete">Comprar agora</button></article>
 </div><p class="purchase-status" id="page-status" role="status"></p></div></section>
 <section class="section policy" id="garantia"><div class="wrap split"><img class="guarantee-art" src="garantia-natal.png" alt="" loading="lazy" decoding="async"><h2>Garantia de 7 dias</h2><p>Você tem até 7 dias após a compra para pedir o reembolso. Guarde o comprovante para localizar seu pedido e use o canal de atendimento informado na confirmação da compra.</p></div></section>
 <section class="section faq" id="faq"><div class="wrap split">
 <h2>Perguntas frequentes</h2><div>
-<details><summary>O que recebo no kit principal?</summary><p>Você recebe dois PDFs A4 com 100 atividades ao todo: 50 de Natal e 50 da Virada. Cada edição traz instruções, materiais necessários e um roteiro para o anfitrião, além de cartelas de bingo, fichas, cartões de mímica e um placar.</p></details>
+<details><summary>O que recebo no kit principal?</summary><p>O Plano Básico traz dois PDFs A4 com 60 jogos ao todo: 30 de Natal e 30 de Ano Novo. Cada edição traz instruções, materiais necessários e um roteiro para o anfitrião, além de cartelas de bingo, fichas, cartões de mímica e um placar.</p></details>
 <details><summary>O que muda no Plano Completo?</summary><p>O Completo inclui todo o Básico e os cinco bônus, incluindo a gincana e os jogos que você pode conduzir sem imprimir.</p></details>
 <details><summary>Preciso de impressora colorida?</summary><p>Você pode imprimir as páginas dos jogos em A4, em cores ou em preto e branco. Imprima somente as páginas da rodada que vai jogar.</p></details>
 <details><summary>Crianças e adultos podem jogar juntos?</summary><p>Sim. Você pode formar duplas ou equipes de idades diferentes e ler as perguntas em voz alta para incluir quem ainda está aprendendo a ler.</p></details>
@@ -254,7 +254,7 @@ const media = {
   gincana: 'bonus/gincana.png', historias: 'bonus/historias.png',
   amigoSecreto: 'bonus/amigo-secreto.png', capsula: 'bonus/capsula.png',
   extras: 'bonus/jogos-sem-impressora.png',
-  planoBasico: 'planos/plano-basico-familia.png', planoCompleto: 'planos/plano-completo-familia.png'
+  planoBasico: 'planos/plano-basico-familia-quadrado.png', planoCompleto: 'planos/plano-completo-familia-quadrado.png'
 };
 document.querySelectorAll('[data-media]').forEach(slot => {
   const source = media[slot.dataset.media];
