@@ -117,6 +117,7 @@ h2{font-size:clamp(2rem,4.5vw,3.3rem)}
 @media(max-width:760px){.creator-photo{align-self:center;transform:none}}
 .roulette-label{width:74px;left:50%;top:50%;font-size:.62rem;line-height:1.05;text-align:center;transform:translate(-50%,-50%) rotate(var(--angle)) translateY(-88px) rotate(calc(-1 * var(--angle)))}.roulette-label:nth-child(1){--angle:30deg}.roulette-label:nth-child(2){--angle:90deg}.roulette-label:nth-child(3){--angle:150deg}.roulette-label:nth-child(4){--angle:210deg}.roulette-label:nth-child(5){--angle:270deg}.roulette-label:nth-child(6){--angle:330deg}
 .roulette-label{transform:none!important;width:82px;left:auto;top:auto}.roulette-label:nth-child(1){top:28px;left:calc(50% - 41px)}.roulette-label:nth-child(2){top:78px;right:10px}.roulette-label:nth-child(3){bottom:78px;right:10px}.roulette-label:nth-child(4){bottom:28px;left:calc(50% - 41px)}.roulette-label:nth-child(5){bottom:78px;left:10px}.roulette-label:nth-child(6){top:78px;left:10px}
+.roulette-label{transform:translate(-50%,-50%)!important}.roulette-label:nth-child(1){top:25%;left:64%}.roulette-label:nth-child(2){top:50%;left:78%;right:auto}.roulette-label:nth-child(3){top:75%;left:64%;right:auto;bottom:auto}.roulette-label:nth-child(4){top:75%;left:36%;bottom:auto}.roulette-label:nth-child(5){top:50%;left:22%;bottom:auto}.roulette-label:nth-child(6){top:25%;left:36%}
 .seal{justify-self:center;width:clamp(145px,25vw,195px);aspect-ratio:1;display:grid;align-content:center;justify-items:center;gap:.2rem;background:#22624c;color:white;border-radius:50%;border:5px solid #22624c;box-shadow:inset 0 0 0 3px #c9e8ad,0 5px 0 #ccd6ad;transform:rotate(-6deg);line-height:1;text-transform:uppercase;font-weight:850;letter-spacing:.08em;font-size:.76rem}
 .seal strong{font-size:clamp(2rem,5vw,3rem);letter-spacing:-.06em;color:#e8f9c9;text-transform:none}
 /* Christmas reds and greens lead into a midnight-blue New Year's palette. */
@@ -327,7 +328,8 @@ document.getElementById('spin-roulette').addEventListener('click', () => {
   const spin = document.getElementById('spin-roulette');
   const wheel = document.getElementById('roulette-wheel');
   spin.disabled = true;
-  wheel.style.transform = 'rotate(1980deg)';
+  // O giro termina sempre na fatia vermelha de Kit completo — R$ 15,90.
+  wheel.style.transform = 'rotate(2160deg)';
   window.setTimeout(() => {
     document.getElementById('roulette-step').style.display = 'none';
     document.getElementById('roulette-result').classList.add('is-visible');
