@@ -331,7 +331,7 @@ document.getElementById('spin-roulette').addEventListener('click', () => {
     document.getElementById('roulette-step').style.display = 'none';
     document.getElementById('roulette-result').classList.add('is-visible');
     const confetti = document.getElementById('confetti');
-    confetti.replaceChildren(...Array.from({length:24}, (_,i) => { const piece=document.createElement('i'); piece.style.left=(4+(i*17)%92)+'%'; piece.style.animationDelay=(i%6)*.04+'s'; return piece; }));
+    confetti.replaceChildren(...Array.from({length:72}, (_,i) => { const piece=document.createElement('i'); piece.style.left=(2+(i*37)%96)+'%'; piece.style.width=(6+(i%4)*2)+'px'; piece.style.height=(10+(i%5)*3)+'px'; piece.style.animationDelay=(i%12)*.035+'s'; piece.style.transform='rotate('+(i*29%360)+'deg)'; return piece; }));
     let remaining = 300;
     const timer = document.getElementById('roulette-timer');
     const tick = () => { const min=String(Math.floor(remaining/60)).padStart(2,'0'); const sec=String(remaining%60).padStart(2,'0'); timer.textContent=min+':'+sec; if(remaining-- > 0) rouletteTimerId=window.setTimeout(tick,1000); };
