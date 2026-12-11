@@ -281,6 +281,12 @@ document.querySelectorAll('[data-media]').forEach(slot => {
   image.loading = 'lazy';
   slot.append(image);
 });
+// Prioriza o carregamento visual das imagens da página, inclusive as inseridas dinamicamente.
+document.querySelectorAll('img').forEach(image => {
+  image.loading = 'eager';
+  image.fetchPriority = 'high';
+  image.decoding = 'async';
+});
 if (media.video) {
   const video = document.createElement('video');
   video.controls = true;
