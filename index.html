@@ -83,8 +83,8 @@ h2{font-size:clamp(2rem,4.5vw,3.3rem)}
 .offer-banner small{display:block;font-size:.82rem}
 .media-slot{display:grid;place-items:center;overflow:hidden;min-width:0;border:1px dashed #9b8a88;border-radius:10px;background:#fffdf9;color:#655460}
 .media-slot img{width:100%;height:100%;object-fit:contain;display:block}
-.video-slot{width:min(720px,100%);margin-inline:auto;aspect-ratio:16/9;background:#292437;color:#fff}
-.video-slot video{display:block;width:100%;height:100%}
+.video-slot{width:min(380px,100%);margin-inline:auto;aspect-ratio:9/16;background:#292437;color:#fff}
+.video-slot video{display:block;width:100%;height:100%;object-fit:contain;background:#292437}
 .carousel{min-width:0;width:100%;text-align:center;--gap:14px;--pace:42s}
 .carousel-window{overflow:hidden;padding:.75rem 0 1rem}
 .carousel-track,.carousel-group{display:flex;width:max-content}
@@ -266,7 +266,7 @@ const checkoutUrls = {
 };
 // Preencha com caminhos relativos para as mídias ou URLs diretas.
 const media = {
-  video: 'videos/ad-03-mostrado-o-produto.mov', videoPoster: 'planos/plano-completo-familia-quadrado.png',
+  video: 'videos/ad-03-mostrado-o-produto.mov', videoPoster: '',
   gincana: 'bonus/gincana.png', historias: 'bonus/historias.png',
   amigoSecreto: 'bonus/amigo-secreto.png', capsula: 'bonus/capsula.png',
   extras: 'bonus/jogos-sem-impressora.png',
